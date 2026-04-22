@@ -1,0 +1,21 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.1rem;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.badge {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+    font-size: 0.9rem;
+}
